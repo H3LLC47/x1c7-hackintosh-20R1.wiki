@@ -1,0 +1,1 @@
+Follow this guide [Here](https://dortania.github.io/OpenCore-Post-Install/universal/oc2hdd.html#grabbing-opencore-off-the-usb)
